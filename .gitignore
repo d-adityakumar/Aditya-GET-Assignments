@@ -1,0 +1,25 @@
+# Compiled Java class files and archives
+*.class
+*.jar
+*.war
+*.ear
+
+# IntelliJ IDEA configuration and build folders
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# Maven / Gradle build folders (in case you use them later)
+target/
+build/
+.gradle/
+
+# Java crash logs
+hs_err_pid*
+replay_pid*
+
+# OS-specific junk files
+.DS_Store
+Thumbs.db
