@@ -1,3 +1,4 @@
+
 import java.util.Scanner;
 
 public class AgeValidator {
@@ -8,7 +9,6 @@ public class AgeValidator {
             System.out.print("Enter your age (or press Enter to exit): ");
             String input = scanner.nextLine().trim();
 
-            // Exit the loop if the user presses Enter with no input
             if (input.isEmpty()) {
                 System.out.println("Exiting...");
                 break;
@@ -18,13 +18,12 @@ public class AgeValidator {
                 int age = Integer.parseInt(input);
 
                 if (age < 0 || age > 120) {
-                    System.out.println("Invalid age. Please enter a realistic age (0–120).");
-                } else if (age < 18) {
-                    System.out.println("Access denied. You must be at least 18 years old.");
+                    System.out.println("Invalid Age. Enter an age between 0 and 120.");
                 } else {
                     System.out.println("Valid Age");
-                    break; // Exit the loop once a valid age is entered
+                    break;
                 }
+
             } catch (NumberFormatException e) {
                 System.out.println("Invalid input. Please enter a whole number.");
             }
